@@ -1,0 +1,448 @@
+/* ******************INDSTILLINGER For opgave 1-20*************** */
+/* ***************Det er herunder du skal rette:***************** */
+
+/*-------------------------------boks 1--------------------------------*/
+
+.box1 .content {color: white; font-family: Arial, Helvetica, sans-serif; font-size: 1.6rem; text-shadow: 5px 4px 10px blueviolet;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+
+.box2 .content {font-weight: 400; font-family: Arial, Helvetica, sans-serif; font-size: 1.4rem; 
+}
+
+/*-------------------------------boks 3--------------------------------*/
+
+.box3 .content {font-size: 1.5rem; color: green; text-shadow: 3px 3px 3px green; font-weight: 200;
+}
+.box3 .content p::first-letter {font-size: 3rem; color: blue; text-shadow: 3px 3px 5px green;} 
+
+
+/*-------------------------------boks 4--------------------------------*/
+
+.box4 .content {text-transform: uppercase; color: crimson; font-size: 1.4rem;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+
+@font-face {
+  /*Her har jeg skrevet @font-face koden for dig - i den næste opgave skal du selv skrive den*/
+  font-family: minFont;
+  src: url("elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box5 .content {font-family: minFont; color: rgb(253, 186, 77); font-size: 4rem; 
+
+}
+
+/*-------------------------------boks 6--------------------------------*/
+
+@font-face {
+  /*Her har jeg skrevet @font-face koden for dig - i den næste opgave skal du selv skrive den*/
+  font-family: rusminFont;
+  src: url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  /*Minder om forrige eksempel - husk at bruge et andet navn*/
+}
+
+.box6 .content { font-family: rusminFont; color: rgb(164, 25, 53); font-size: 3rem;
+}
+
+/*-------------------------------boks 7------------ --------------------*/
+
+.box7 .content {
+  font-family: "Krona One", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  color: rgb(5, 90, 249);
+  font-size: 2.5rem;
+}
+
+  
+
+/*-------------------------------boks 8--------------------------------*/
+
+.box8 .content {font-family: "Pacifico", cursive;
+  font-weight: bold;
+  font-style: normal;
+  color: blueviolet;
+  font-size: 3.5rem;
+
+}
+
+/*-------------------------------boks 9--------------------------------*/
+
+.box9 .content {background-color: rgb(160, 228, 160); font-size: 1.2rem; line-height: 2rem;}
+
+/*-------------------------------boks 10--------------------------------*/
+
+.box10 .content {background-color: aliceblue; font-size: 1.2rem; letter-spacing: 0.1rem;
+}
+
+/*-------------------------------boks 11--------------------------------*/
+
+.box11 .content a {
+  color: blue;
+  text-decoration: underline;
+  font-weight: normal;
+}
+div:nth-of-type(2) a {
+  color: orangered;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/*-------------------------------boks 12--------------------------------*/
+
+.box12 .content {background-image: url("bg_images/himmel.jpeg"); background-size: cover; font-weight: bold; color: crimson; font-size: 2rem;
+ 
+}
+
+/*-------------------------------boks 13--------------------------------*/
+
+.box13 .content {
+  font-size: 80px; /* størrelsen på teksten */
+  font-weight: bold; /* gør teksten tyk */
+  text-align: left;
+  
+  /* indsæt det samme billede som i forrige opgave */
+  background-image: url("bg_images/himmel.jpeg"); 
+  background-size: cover; /* dækker hele teksten */
+  background-position: center;
+  /* her sker magien */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent; /* gør teksten gennemsigtig */}
+
+/*-------------------------------boks 14--------------------------------*/
+
+.box14 .content {  background-image: linear-gradient(
+    to bottom,
+    #ff66ff,
+    #ff9966,
+    #ff0000
+  );
+  color: white;
+  font-size: 34px;
+  font-style: italic;
+  text-align: right;
+  padding: 20px;
+}
+/*-------------------------------boks 15--------------------------------*/
+
+.box15 .content {
+  background:
+    url("bg_images/blomst.png") no-repeat right center,
+    linear-gradient(
+      to right,
+      #f6b26b,
+      #d98bd8,
+      #5bc0c8
+    );
+
+  background-size:
+    120px,
+    cover;
+
+  color: white;
+  font-size: 24px;
+  padding: 20px;
+}
+
+
+/*-------------------------------boks 16--------------------------------*/
+
+.box16 .content {width: 100%;
+  height: 200px;
+
+  background-image: repeating-radial-gradient(
+    circle at top left,
+    black 0px,
+    maroon 20px,
+    pink 40px,
+    white 60px
+  );
+}
+
+
+/*-------------------------------boks 17--------------------------------*/
+
+
+
+.box17 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: space-around;
+  /*Kode som sætter baggrundsbillede (himmel.jpg ind)    */
+  background-image: url(bg_images/himmel.jpeg);
+  background-size: 100%;
+}
+
+/*Kunne gøres smartere, men så blev det lidt for besværligt for de studerende:*/
+
+.box17 .content .kvadrat1 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  /*Indsæt selv blomsten med background-image og background-size*/
+  background-image: url(bg_images/blomst.png);
+  background-size: 100%;
+  /*Baggrundsfarve*/
+  background-color: #fed842;
+}
+
+.box17 .content .kvadrat2 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  /*Indsæt blomsten med background-image og background-size*/
+  background-image: url(bg_images/blomst.png);
+  background-size: 100%;
+  /*Baggrundsfarve*/
+  background-color: #fed8428f;
+}
+
+
+/*-------------------------------boks 18--------------------------------*/
+
+.box18 .content {
+  /* Flex som i de andre opgaver */
+  display: flex;
+  justify-content: center;
+
+  /* Baggrund (fx hav / himmel) */
+  background-image: url("bg_images/blue.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 30px;
+}
+
+/* Kvadrat med blomst */
+.box18 .content .kvadrat {
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  background-image: url("bg_images/blomst.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* CSS filter */
+  filter: sepia(100%);
+}
+
+.box19 .content {
+  padding: 30px;
+  background: linear-gradient(135deg, #f7f7f7, #eaeaea);
+}
+
+/* Selve teksten */
+/* ================================
+   19. Din egen tekst styling
+   ================================ */
+
+/* Content-boksen omkring teksten */
+.box19 .content {
+  /* Luft omkring teksten */
+  padding: 30px;
+
+  /* Neutral baggrund så teksten står tydeligt */
+  background-color: #f4f4f4;
+}
+
+/* Selve teksten */
+.box19 .content p {
+  /* Serif-font passer godt til længere / akademisk tekst */
+  font-family: Georgia, "Times New Roman", serif;
+
+  /* Større tekst for bedre læsbarhed */
+  font-size: 1.5rem;
+  line-height: 1.6;
+
+  /* Tekstfarve */
+  color: #222;
+
+  /* Hvid boks omkring teksten */
+  background-color: white;
+
+  /* Indvendig luft */
+  padding: 25px;
+
+  /* Visuel markering i venstre side */
+  border-left: 6px solid hotpink;
+
+  /* Runde hjørner */
+  border-radius: 4px;
+
+  /* Skygge der giver dybde */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Gør første bogstav ekstra markant */
+.box19 .content p::first-letter {
+  /* Større første bogstav */
+  font-size: 3rem;
+
+  /* Fed skrift */
+  font-weight: bold;
+
+  /* Accentfarve */
+  color: hotpink;
+
+  /* Flyt bogstavet til venstre for klassisk typografi */
+  float: left;
+
+  /* Afstand til resten af teksten */
+  margin-right: 10px;
+
+  /* Samme højde som tekstlinjen */
+  line-height: 1;
+}
+
+/* ================================
+   20. Din egen baggrund
+   ================================ */
+
+/* Content-boksen i box20 */
+.box20 .content {
+  /* God luft omkring indholdet */
+  padding: 60px 30px;
+
+  /* Centrer teksten horisontalt */
+  text-align: center;
+
+  /* Gradient som baggrund */
+  background: linear-gradient(
+    135deg,
+    #1e3c72,
+    #2a5298
+  );
+}
+
+/* Teksten oven på baggrunden */
+.box20 .content p {
+  /* Stor og tydelig tekst */
+  font-size: 2rem;
+  font-weight: bold;
+
+  /* Giver lidt mere luft mellem bogstaver */
+  letter-spacing: 2px;
+
+  /* Gradient bruges som farve til teksten */
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #ffb6c1
+  );
+
+  /* Klipper baggrunden til teksten */
+  -webkit-background-clip: text;
+
+  /* Gør selve tekstfarven gennemsigtig */
+  -webkit-text-fill-color: transparent;
+}
+/* ================================
+   20. Din egen baggrund
+   ================================ */
+
+/* ================================
+   20. Din egen baggrund (NY)
+   ================================ */
+
+.box20 .content {
+  /* Giver boksen en klar højde */
+  min-height: 220px;
+
+  /* Luft omkring teksten */
+  padding: 40px;
+
+  /* Centrer tekst vandret og lodret */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* Kombineret baggrund:
+     - radial gradient giver lys midte
+     - linear gradient giver dybde */
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(255, 255, 255, 0.15),
+      rgba(0, 0, 0, 0.6)
+    ),
+    linear-gradient(
+      135deg,
+      #3a7bd5,
+      #3a6073
+    );
+}
+
+/* Teksten ovenpå baggrunden */
+/* ================================
+   20. Din egen baggrund – VILD
+   ================================ */
+
+.box20 .content {
+  min-height: 260px;
+  padding: 50px;
+
+  /* Centrer tekst */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* Neon / cyber baggrund med flere lag */
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.05) 2px,
+      transparent 2px,
+      transparent 6px
+    ),
+    radial-gradient(
+      circle at center,
+      #ff00cc,
+      #330033,
+      #000000
+    );
+
+  /* Let “glød” omkring boksen */
+  box-shadow:
+    inset 0 0 40px rgba(255, 0, 204, 0.4),
+    0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Teksten */
+.box20 .content p {
+  font-family: "Courier New", monospace;
+  font-size: 1.4rem;
+  line-height: 1.8;
+
+  /* Neon-tekst */
+  color: #00fff0;
+
+  /* Tekst-glød */
+  text-shadow:
+    0 0 5px #00fff0,
+    0 0 15px rgba(0, 255, 240, 0.8),
+    0 0 30px rgba(255, 0, 204, 0.6);
+
+  /* Gør teksten small-caps-agtig */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  max-width: 600px;
+}
